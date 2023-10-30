@@ -1,0 +1,3 @@
+Following our philosophy of ["too complicated, too dumb"](https://github.com/ravimohan1991/KarmaEngine/wiki/If-something-is-too-complicated-it-probably-is-dumb), we survey cdl86 (compact detouring library 86) and try to understand how detouring concept can be applied across platforms of interest.
+
+The basic concept that we are attempting to apply on the platforms is rasterized out (as in chalked out, hehe) in official Microsoft Detouring [wiki](https://github.com/microsoft/Detours/wiki/OverviewInterception).
